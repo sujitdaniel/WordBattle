@@ -1,0 +1,349 @@
+Piano:
+- Musical instrument
+- Black and white keys
+- Played with fingers
+- Can be grand or upright
+- Used in many music genres
+
+Telescope:
+- Astronomical tool
+- Used for stargazing
+- Can magnify distant objects
+- Often found in observatories
+- Helps study celestial bodies
+
+Elephant:
+- Largest land animal
+- Has a long trunk
+- Native to Africa and Asia
+- Eats plants
+- Has large ears
+
+Doctor:
+- Medical professional
+- Works in hospitals
+- Helps sick people
+- Can specialize in many fields
+- Wears a white coat
+
+Bicycle:
+- Two-wheeled vehicle
+- Powered by pedaling
+- Used for transportation or recreation
+- Can have gears
+- Eco-friendly mode of transport
+
+Library:
+- Collection of books
+- Place for reading and study
+- Can borrow items
+- Quiet environment
+- Has digital and print resources
+
+Volcano:
+- Mountain that erupts
+- Spews lava and ash
+- Found on tectonic plate boundaries
+- Can be dormant or active
+- Creates new landforms
+
+Computer:
+- Electronic device
+- Used for computing tasks
+- Can connect to the internet
+- Has hardware and software
+- Used in homes and offices
+
+Chocolate:
+- Sweet treat
+- Made from cocoa
+- Can be dark or milk
+- Eaten as dessert
+- Originates from the Americas
+
+Butterfly:
+- Insect with colorful wings
+- Undergoes metamorphosis
+- Feeds on nectar
+- Can migrate long distances
+- Symbol of transformation
+
+Guitar:
+- Stringed musical instrument
+- Has a body and neck
+- Played by strumming or plucking
+- Used in many music styles
+- Can be acoustic or electric
+
+Museum:
+- Place to display art or historical objects
+- Educational and cultural site
+- Has various exhibits
+- Can be themed (art, science)
+- Preserves human history
+
+Rainbow:
+- Colorful arc in the sky
+- Appears after rain
+- Made by light refracting in water droplets
+- Symbol of hope and diversity
+- Has seven distinct colors
+
+Submarine:
+- Underwater vessel
+- Used by navies or for research
+- Can operate deep below the surface
+- Powered by nuclear or diesel engines
+- Famous for stealth capabilities
+
+Photographer:
+- Person who takes photographs
+- Can work in various genres
+- Uses a camera
+- Might work in studios or outdoors
+- Captures moments and memories
+
+Sunflower:
+- Tall plant with a large flower
+- The flower head turns to follow the sun
+- Seeds are edible
+- Symbol of happiness and warmth
+- Used for oil and snacks
+
+Dinosaur:
+- Extinct prehistoric reptiles
+- Lived millions of years ago
+- Varied in size from small to gigantic
+- Fossils found worldwide
+- Subject of much scientific study
+
+Pyramid:
+- Ancient monumental structure
+- Found in Egypt and other cultures
+- Tomb for pharaohs and elite
+- Built from stone blocks
+- Symbolizes engineering and architectural skill
+
+Helicopter:
+- Aircraft with rotating blades
+- Can take off and land vertically
+- Used for transport, rescue, and military
+- More maneuverable than airplanes
+- Has a cockpit and tail boom
+
+Penguin:
+- Flightless bird
+- Lives in the Southern Hemisphere
+- Known for black and white plumage
+- Excellent swimmer
+- Lives in colonies
+
+Bridge:
+- Structure spanning and providing passage
+- Over obstacles like rivers or roads
+- Can be made of steel, concrete
+- Famous examples include Golden Gate
+- Used for transportation
+
+Astronaut:
+- Travels in space
+- Works on spacecrafts
+- Studies space and the universe
+- Undergoes extensive training
+- Can conduct experiments in space
+
+Mirror:
+- Reflective surface
+- Shows an image of what's in front
+- Used for personal grooming
+- Made of glass with a metallic coating
+- Can be decorative or functional
+
+Lighthouse:
+- Tall tower emitting light
+- Guides ships at sea
+- Located near coastlines
+- Often historical and picturesque
+- Symbol of safety and guidance
+
+Jellyfish:
+- Marine creature
+- Transparent, bell-shaped body with tentacles
+- Can sting to capture prey
+- Found in oceans worldwide
+- Some species glow in the dark
+
+Cactus:
+- Desert plant
+- Stores water in its thick stem
+- Has spines instead of leaves
+- Adapted to hot, dry environments
+- Some flower beautifully
+
+Skyscraper:
+- Very tall building
+- Defines city skylines
+- Used for offices, apartments
+- Requires advanced engineering
+- Symbol of urban development
+
+Robot:
+- Automated machine
+- Can perform tasks autonomously
+- Used in manufacturing, healthcare
+- Operates on programmed instructions
+- Represents technological advancement
+
+Ship:
+- Powered by wind on sails
+- Used for recreation, sport
+- Has a hull, mast, and sails
+- Navigated by steering and sail adjustment
+- Symbol of freedom on the water
+
+Firefighter:
+- Profession fighting fires
+- Saves lives and property
+- Wears protective gear
+- Uses fire trucks, hoses
+- Trained for rescue operations
+
+Waterfall:
+- Natural water flow
+- Over a vertical drop
+- Found in mountains or cliffs
+- Creates a scenic view
+- Sound of flowing water
+
+Violin:
+- Stringed musical instrument
+- Played with a bow
+- Has a distinctive shape
+- Used in classical and folk music
+- Requires skill to play
+
+Castle:
+- Large fortified building
+- Historically a residence for nobility
+- Features like towers and moats
+- Symbol of medieval times
+- Often a tourist attraction
+
+Dragon:
+- Mythical creature
+- Reptilian, breathes fire
+- Featured in folklore worldwide
+- Symbolizes power or danger
+- Depicted in fantasy literature and movies
+
+Ice Cream:
+- Frozen dessert
+- Made from dairy and sugar
+- Comes in various flavors
+- Often eaten in summer
+- Served in cones or cups
+
+Chef:
+- Professional cook
+- Works in restaurants
+- Creates and prepares meals
+- Skilled in culinary arts
+- Responsible for kitchen management
+
+Puzzle:
+- Game or problem
+- Requires ingenuity to solve
+- Can be jigsaw or crossword
+- Enjoyed by all ages
+- Stimulates the brain
+
+Kangaroo:
+- Marsupial from Australia
+- Hops on powerful legs
+- Carries young in a pouch
+- Known for boxing stance
+- Herbivorous diet
+
+Wizard:
+- Magical practitioner
+- Featured in fantasy stories
+- Casts spells, wears robes
+- Wise and powerful
+- Often has a beard or staff
+
+Statue:
+- Sculpted figure
+- Made of metal or stone
+- Represents a person or concept
+- Found in public spaces
+- Historical or artistic significance
+
+Hurricane:
+- Powerful tropical storm
+- Characterized by strong winds
+- Forms over warm ocean waters
+- Can cause significant damage
+- Measured in categories
+
+Globe:
+- Spherical representation of Earth
+- Shows continents, oceans
+- Used for geography education
+- Rotates on an axis
+- Helps understand Earth's geography
+
+Zebra:
+- African wild horse
+- Striped black and white
+- Lives in herds
+- Eats grass
+- Known for its stripes
+
+Train:
+- Rail-based transportation
+- Carries people or goods
+- Runs on tracks
+- Can be steam, diesel, or electric
+- Used for long-distance travel
+
+Maple Tree:
+- Deciduous tree
+- Known for its sap
+- Leaves turn vibrant colors in fall
+- Sap used to make syrup
+- Symbol of Canada
+
+Knight:
+- Medieval warrior
+- Served lords or kings
+- Wore armor, rode horses
+- Symbol of chivalry
+- Participated in jousting tournaments
+
+Sphinx:
+- Mythical creature with a lion's body and human head
+- Associated with Egyptian and Greek mythology
+- Guardian of treasures and secrets
+- Famous for its riddles
+- Iconic statue in Giza
+
+Tiger:
+- Large feline
+- Striped fur
+- Native to Asia
+- Top predator in its habitat
+- Endangered species
+
+Clock:
+- Device for telling time
+- Can be analog or digital
+- Has hands or digits
+- Used in homes and public places
+- Regulates daily activities
+
+Compass:
+- Navigation instrument
+- Points north
+- Used for orientation
+- Essential for travelers and explorers
+- Historical significance in navigation
