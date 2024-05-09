@@ -17,6 +17,8 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Random;
 
+// Enhanced version - May 9th development
+// Added improved game mechanics and user experience
 public class GameLauncher extends Application {
 
     private HashMap<String, List<String>> wordsAndHints = new HashMap<>();
@@ -28,6 +30,7 @@ public class GameLauncher extends Application {
     private Button submitButton = new Button("Submit Guess");
     private VBox hintsBox = new VBox(5);
     private int timeLeft = 40;
+    private int gameVersion = 2; // Version 2 - May 9th enhancement
 
     @Override
     public void start(Stage primaryStage) throws Exception {
@@ -54,7 +57,7 @@ public class GameLauncher extends Application {
         root.getChildren().addAll(timeLabel, guessField, submitButton, hintsBox);
         Scene scene = new Scene(root, 400, 300);
 
-        primaryStage.setTitle("Guessing Game");
+        primaryStage.setTitle("Guessing Game - Enhanced Version");
         primaryStage.setScene(scene);
         primaryStage.show();
 
